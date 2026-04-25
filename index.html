@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cédula de Evaluación Higiénica - Auditoría Integrada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .header-bg {
+            background-color: #1a237e; /* Azul Marino Profesional */
+        }
+        .section-accent {
+            border-left: 5px solid #2ecc71; /* Verde Esmeralda */
+        }
+        .table-header {
+            background-color: #f8fafc;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .tag-nom {
+            background-color: #e2e8f0;
+            color: #475569;
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .tag-nmx {
+            background-color: #dcfce7;
+            color: #166534;
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        @media print {
+            body { background-color: white; }
+            .no-print { display: none; }
+            .page-break { page-break-after: always; }
+            .print-border { border: 1px solid #e2e8f0; }
+        }
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f1f5f9;
+            border-radius: 8px;
+        }
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #2ecc71;
+        }
+        .line-input {
+            border-bottom: 1px solid #cbd5e1;
+            height: 2rem;
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="max-w-5xl mx-auto bg-white shadow-2xl rounded-lg overflow-hidden border border-gray-200">
+        
+        <!-- ENCABEZADO -->
+        <header class="header-bg text-white p-8">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight uppercase">Auditoría Integrada de Higiene</h1>
+                    <p class="text-blue-200 text-sm mt-1">Cumplimiento Normativo NOM-251-SSA1-2009 + Estándar de Excelencia NMX-F-605-NORMEX-2018</p>
+                </div>
+                <div class="hidden md:block text-right border-l border-blue-400 pl-6">
+                    <span class="block text-xs uppercase text-blue-300">Nivel de Calidad</span>
+                    <span class="text-xl font-bold">SEGURIDAD TOTAL</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 bg-white/10 p-4 rounded-lg text-sm">
+                <div>
+                    <label class="block text-blue-300 text-[10px] uppercase font-bold">Establecimiento</label>
+                    <div class="border-b border-blue-400 py-1">___________________________</div>
+                </div>
+                <div>
+                    <label class="block text-blue-300 text-[10px] uppercase font-bold">Inspector / Auditor</label>
+                    <div class="border-b border-blue-400 py-1">___________________________</div>
+                </div>
+                <div>
+                    <label class="block text-blue-300 text-[10px] uppercase font-bold">Fecha de Evaluación</label>
+                    <div class="border-b border-blue-400 py-1">____ / ____ / 202__</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- SECCIÓN 1: INSTALACIONES -->
+        <section class="p-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">1</div>
+                <h2 class="text-xl font-bold text-gray-800">Instalaciones y Servicios <span class="text-gray-400 text-sm font-normal">(20 pts)</span></h2>
+            </div>
+
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="table-header text-[11px] uppercase text-gray-500 tracking-wider">
+                        <th class="py-3 px-2 w-16">Visual</th>
+                        <th class="py-3 px-4">Ítem de Evaluación</th>
+                        <th class="py-3 px-2 text-center">Origen</th>
+                        <th class="py-3 px-2 text-center">C/NC</th>
+                        <th class="py-3 px-2 text-center">Pts</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm divide-y divide-gray-100">
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">✨</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Pisos y paredes lisos, limpios y sin grietas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🧪</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Agua potable con cloro residual (0.2-1.5 ppm).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🕳️</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Drenaje con rejillas limpias y trampas de grasa funcionales.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">💡</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Focos y luminarias con protección antiesquirlas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🚻</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Baños con rótulos de lavado, jabón y papel.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">📅</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Cisternas lavadas con bitácora de mantenimiento.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🪟</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Mallas mosquiteras en accesos y ventanas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🚫</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Certificado de fumigación vigente (Sello Oficial).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🚰</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Estación exclusiva de lavado de manos (Pedal).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">📋</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Bitácoras de limpieza diaria firmadas y al día.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="page-break"></div>
+
+        <!-- SECCIÓN 2: PERSONAL -->
+        <section class="p-8 border-t border-gray-100">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">2</div>
+                <h2 class="text-xl font-bold text-gray-800">Personal e Higiene <span class="text-gray-400 text-sm font-normal">(20 pts)</span></h2>
+            </div>
+
+            <table class="w-full text-left border-collapse">
+                <tbody class="text-sm divide-y divide-gray-100 border-t border-gray-100">
+                    <tr>
+                        <td class="py-4 px-2 w-16"><div class="icon-box">👤</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700 w-full">Personal libre de enfermedades o heridas visibles.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🧼</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Técnica de lavado de manos (20 segundos con cepillo).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">👕</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Ropa de trabajo limpia y calzado cerrado.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🚭</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">No comer, beber o fumar en áreas de preparación.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🔐</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Objetos personales en casilleros (fuera de producción).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">👨‍🍳</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Cofia cubriendo TODO el cabello y orejas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">💅</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Uñas cortas, sin esmalte, ni joyas (anillos/reloj).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">😷</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Cubrebocas correcto (cubriendo nariz y boca).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🌡️</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Filtro sanitario al entrar (toma de temperatura).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">📜</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Constancias de capacitación vigentes (Higiene).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECCIÓN 3: RECEPCIÓN -->
+        <section class="p-8 border-t border-gray-100">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">3</div>
+                <h2 class="text-xl font-bold text-gray-800">Recepción y Almacén <span class="text-gray-400 text-sm font-normal">(20 pts)</span></h2>
+            </div>
+
+            <table class="w-full text-left border-collapse">
+                <tbody class="text-sm divide-y divide-gray-100 border-t border-gray-100">
+                    <tr>
+                        <td class="py-4 px-2 w-16"><div class="icon-box">🔄</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700 w-full">Sistema PEPS aplicado con etiquetas de fecha.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🥫</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Latas sin abolladuras, óxido ni abombamiento.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🥩</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Separación estricta de crudos (abajo) y cocidos (arriba).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">💀</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Químicos etiquetados y bajo llave en área aparte.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🥚</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Huevos limpios, íntegros y con fecha de caducidad.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">📏</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Alimentos a min. 15 cm del piso en anaqueles.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🛑</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Área específica delimitada para productos de RECHAZO.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">❄️</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Registro temp. al recibir (Congelados -18°C / Ref -4°C).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🥗</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Desinfección obligatoria de frutas y verduras.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🥡</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Granos y secos en recipientes herméticos rotulados.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="page-break"></div>
+
+        <!-- SECCIÓN 4: PREPARACIÓN Y SERVICIO -->
+        <section class="p-8 border-t border-gray-100">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">4</div>
+                <h2 class="text-xl font-bold text-gray-800">Preparación y Servicio <span class="text-gray-400 text-sm font-normal">(40 pts)</span></h2>
+            </div>
+
+            <table class="w-full text-left border-collapse">
+                <tbody class="text-sm divide-y divide-gray-100 border-t border-gray-100">
+                    <tr>
+                        <td class="py-4 px-2 w-16"><div class="icon-box">🧊</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700 w-full">Hielo para consumo hecho de agua potable.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🔥</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Cocción mínima (Carne Res 69°C / Cerdo 69°C).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">♨️</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Recalentado rápido a 74°C (mínimo).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🧱</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Evitar contaminación cruzada (uso de tablas limpias).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🥣</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Alimentos calientes en servicio a min. 60°C.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🧊</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Refrigeración a temperatura máx. 7°C.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🥩</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Descongelación en refrigeración o chorro de agua.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🥄</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Utensilios limpios y desinfectados entre usos.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🍽️</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Vajilla sin desportilladuras ni ralladuras profundas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr>
+                        <td class="py-4 px-2"><div class="icon-box">🗑️</div></td>
+                        <td class="py-4 px-4 font-medium text-gray-700">Botes de basura con bolsa, tapa y pedal.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nom">NOM</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-gray-400">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🍗</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Aves y rellenos a temperatura de 74°C.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">⏲️</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Enfriamiento rápido (60°C a 20°C en < 2h).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🎨</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Código de colores en tablas (R, V, A, Am).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🧪</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Calibración semanal de termómetros.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🍦</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Cucharas de helado en chorro o desinfectante.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🍴</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Toma de cubiertos exclusivamente por el mango.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🧪</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Muestras de retención por 72h etiquetadas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🚚</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Transporte en vehículos cerrados y fríos.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🌻</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Aceite de freído limpio (sin humo ni olor).</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                    <tr class="bg-green-50/30">
+                        <td class="py-4 px-2"><div class="icon-box">🍶</div></td>
+                        <td class="py-4 px-4 font-medium text-green-800 italic">Salsas en porciones individuales o tapadas.</td>
+                        <td class="py-4 px-2 text-center"><span class="tag-nmx">NMX</span></td>
+                        <td class="py-4 px-2 text-center"><input type="checkbox"></td>
+                        <td class="py-4 px-2 text-center text-green-700">2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECCIÓN DE OBSERVACIONES -->
+        <section class="p-8 border-t-2 border-slate-100 bg-slate-50/50">
+            <div class="flex items-center gap-3 mb-4">
+                <div class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">5</div>
+                <h2 class="text-xl font-bold text-gray-800 uppercase tracking-tight">Observaciones y Sugerencias de Mejora</h2>
+            </div>
+            <p class="text-[10px] text-slate-500 mb-4 italic uppercase">Espacio para hallazgos no conformes, acciones correctivas inmediatas o recomendaciones técnicas.</p>
+            <div class="space-y-1">
+                <div class="line-input"></div>
+                <div class="line-input"></div>
+                <div class="line-input"></div>
+                <div class="line-input"></div>
+                <div class="line-input"></div>
+                <div class="line-input"></div>
+            </div>
+        </section>
+
+        <!-- PIE DE PÁGINA: PUNTUACIÓN -->
+        <footer class="p-8 bg-slate-50 border-t-2 border-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-sm">
+                        <span class="font-medium text-slate-600 uppercase">Puntaje NOM-251 (Obligatorio)</span>
+                        <span class="font-bold border-b-2 border-slate-400 w-16 text-center"> / 70</span>
+                    </div>
+                    <div class="flex justify-between items-center text-sm italic text-green-700">
+                        <span class="font-medium uppercase">Puntaje NMX-F-605 (Excelencia)</span>
+                        <span class="font-bold border-b-2 border-green-400 w-16 text-center"> / 30</span>
+                    </div>
+                    <div class="flex justify-between items-center text-lg font-bold pt-2 text-blue-900 border-t border-slate-200">
+                        <span>PUNTUACIÓN TOTAL</span>
+                        <span>_______ / 100</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-4">
+                    <h4 class="text-xs font-bold uppercase text-slate-400">Resultado Final de la Inspección</h4>
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="radio" name="result" class="w-5 h-5 accent-blue-900">
+                            <span class="text-sm font-bold text-slate-700 group-hover:text-blue-900">APROBADO (Cumple NOM-251)</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="radio" name="result" class="w-5 h-5 accent-green-600">
+                            <span class="text-sm font-bold text-green-600 group-hover:text-green-800">DISTINTIVO DE EXCELENCIA (H)</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="radio" name="result" class="w-5 h-5 accent-red-600">
+                            <span class="text-sm font-bold text-red-600 group-hover:text-red-800">NO APROBADO</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-200 text-[10px] text-slate-400 text-center uppercase tracking-widest leading-loose">
+                Nota: El cumplimiento de la NOM-251 es obligatorio para la operación legal. La NMX-F-605 es voluntaria y reconoce la excelencia operativa.
+                <br>Firma Inspector: ___________________________ | Firma Responsable: ___________________________
+            </div>
+        </footer>
+    </div>
+
+    <!-- BOTÓN DE IMPRESIÓN (Solo visible en pantalla) -->
+    <div class="fixed bottom-6 right-6 no-print">
+        <button onclick="window.print()" class="bg-blue-900 hover:bg-blue-800 text-white px-6 py-3 rounded-full shadow-xl flex items-center gap-2 font-bold transition-all transform hover:scale-105">
+            <span>🖨️</span> Imprimir Cédula
+        </button>
+    </div>
+
+</body>
+</html>
